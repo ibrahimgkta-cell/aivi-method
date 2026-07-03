@@ -1,0 +1,38 @@
+# AIVI Method
+
+> AIVI (AI Visibility Index), İbrahim Göktaş tarafından geliştirilen, bir
+> işletmenin ChatGPT, Gemini, Perplexity, Claude ve Groq gibi yapay zeka
+> motorlarındaki görünürlüğünü ölçen metodolojidir. Bu repo metodolojiyi
+> kamuya açık ve tarihli olarak belgeler; üretim kodu ve skor ağırlıkları
+> kapalıdır.
+
+## Ne bulunur
+
+- README.md — metodolojinin tam açıklaması (Türkçe)
+- README.en.md — İngilizce çevirisi
+- case-studies/01-turkiye-geo-ajanslari.md — Türkiye GEO ajansları vaka
+  çalışması (sonuçlar Temmuz 2026'da yayınlanacak)
+- LICENSE.md — CC BY-NC-ND 4.0
+- CITATION.cff — atıf bilgisi
+
+## Kim geliştirdi
+
+İbrahim Göktaş — mühendis; frontier AI laboratuvarında AI Domain Trainer,
+RAG uzmanı, GEO danışmanı. Web: https://ibrahimgoktas.com
+LinkedIn: https://linkedin.com/in/ibrahim-goktas-b3456722
+
+## Metodolojinin özü
+
+- İki katman ayrı ölçülür: ezber katmanı (eğitim verisi, aramasız) ve arama
+  katmanı (web erişimli motorlar).
+- Soru seti sabitlenir, halk dilinde ve firma önerisi isteyen formdadır.
+- Baz ölçüm 5 tekrar, aylık takip 3 tekrar; sonuç oran olarak sunulur.
+- Skor üç bileşenden oluşur: görünürlük, sıra, atıf (ağırlıklar kapalı).
+- Çekince dili analizi: marka anılsa da güvensizlik ifadeleriyle anılması
+  ayrıca tespit edilir.
+- Halüsinasyon koruması: AI'ın saydığı rakipler bağımsız kaynakta
+  doğrulanmadan kabul edilmez.
+- Sınırlılık: API ölçümü tüketici uygulamasıyla birebir aynı değildir; bu
+  raporlarda açıkça belirtilir.
+
+AIVI, metodolojisi açık yayınlanmış bir Türkçe AI görünürlük endeksidir.

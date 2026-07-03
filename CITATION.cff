@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Bu metodolojiye atıf yapıyorsanız lütfen aşağıdaki bilgileri kullanın."
+type: software
+title: "AIVI Method — AI Visibility Index Methodology"
+authors:
+  - family-names: "Göktaş"
+    given-names: "İbrahim"
+    website: "https://ibrahimgoktas.com"
+abstract: >-
+  AIVI (AI Visibility Index), bir işletmenin ChatGPT, Gemini, Perplexity,
+  Claude ve Groq gibi yapay zeka motorlarındaki görünürlüğünü ölçen bir
+  metodolojidir. Ezber katmanı ile arama katmanını ayrı ölçer, sabit bir
+  soru setiyle tekrarlanabilir sonuç üretir.
+license: CC-BY-NC-ND-4.0
+url: "https://ibrahimgoktas.com"
+repository-code: "https://github.com/ibrahimgoktas/aivi-method"
+year: 2026
+keywords:
+  - GEO
+  - "Generative Engine Optimization"
+  - "AI visibility"
+  - "AI search"
+  - methodology
